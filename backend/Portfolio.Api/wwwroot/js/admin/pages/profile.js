@@ -118,7 +118,7 @@ export async function profilePage() {
 
 const seoFields = [
   { name: 'seoTitle', label: 'Page title', maxLength: 70, help: 'Shown in browser tabs and search results. Up to 70 characters.' },
-  { name: 'seoDescription', label: 'Meta description', type: 'textarea', rows: 3, maxLength: 170, help: 'Shown in search results and link previews. Up to 170 characters.' },
+  { name: 'seoDescription', label: 'Meta description', type: 'textarea', rows: 3, maxLength: 1000, help: 'Shown in search results and link previews. Up to 1000 characters; search engines usually show only the first 150–160.' },
   { name: 'siteUrl', label: 'Public site URL', type: 'url', maxLength: 500, help: 'e.g. https://yourname.dev — used for canonical links, Open Graph and sitemap.xml.' },
 ];
 

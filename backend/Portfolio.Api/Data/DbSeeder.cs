@@ -171,6 +171,29 @@ public static class DbSeeder
             new Project
             {
                 DisplayOrder = 2, IsFeatured = true, IsPublished = true,
+                Slug = "amar-netrokona", Title = "Amar Netrokona — District Information Portal", Category = "Information Portal",
+                Summary = "Bengali/English digital information portal for Netrokona district: upazilas and unions, tourist spots, education, health, business, food, hotels, transport and emergency numbers in one place.",
+                Description = "A bilingual guide to Netrokona, the district of the Garo hills and haors in Mymensingh division. It gathers reliable information on all 10 upazilas and their unions, history and heritage, places to visit, institutions, hospitals, local businesses and agriculture, traditional food, hotels and transport, with site-wide search and interactive maps.",
+                Technologies = ["React", "Vite", "React Router", "Leaflet", "OpenStreetMap", "Vercel"],
+                Features =
+                [
+                    "Bengali and English interface with a language switch",
+                    "Site-wide search across places, schools, food and upazilas",
+                    "Guides to all 10 upazilas and their unions, with interactive maps",
+                    "Sections for history, tourist spots, education, health, business and agriculture, food, hotels and transport",
+                    "Photo gallery with credited images and a list of emergency numbers",
+                ],
+                Responsibilities =
+                [
+                    "Designed and built the responsive React + Vite front end with client-side routing.",
+                    "Integrated Leaflet and OpenStreetMap maps for upazilas and places.",
+                    "Structured the district content in Bengali and English and deployed the site to Vercel.",
+                ],
+                LiveUrl = "https://amar-netrokona.vercel.app/",
+            },
+            new Project
+            {
+                DisplayOrder = 3, IsFeatured = true, IsPublished = true,
                 Slug = "bonik-online", Title = "Bonik Online", Category = "E-Commerce & Business Management",
                 Summary = "Multi-tenant e-commerce and business management platform used by multiple businesses to manage end-to-end operations.",
                 Description = "A multi-tenant platform covering products, inventory, purchases, sales, customers and orders, plus accounting, transaction tracking, reporting and business analytics.",
@@ -190,7 +213,7 @@ public static class DbSeeder
             },
             new Project
             {
-                DisplayOrder = 3, IsFeatured = true, IsPublished = true,
+                DisplayOrder = 4, IsFeatured = true, IsPublished = true,
                 Slug = "ccdv-climate-portal", Title = "CCDV Climate Portal", Category = "Content Management Portal",
                 Summary = "Climate portal with an admin dashboard for managing content, publications, users, donations, orders and community interactions.",
                 Technologies = ["ASP.NET Core", "C#", "React", "TypeScript", "MySQL", "Entity Framework Core"],
@@ -210,7 +233,7 @@ public static class DbSeeder
             },
             new Project
             {
-                DisplayOrder = 4, IsFeatured = true, IsPublished = true,
+                DisplayOrder = 5, IsFeatured = true, IsPublished = true,
                 Slug = "look-space-solutions", Title = "Look Space Solutions", Category = "Corporate & Career Platform",
                 Summary = "Corporate website and career management platform with dynamic job and content management.",
                 Technologies = ["ASP.NET Core", "C#", "React", "TypeScript", "MySQL", "Entity Framework Core"],
@@ -229,7 +252,7 @@ public static class DbSeeder
             },
             new Project
             {
-                DisplayOrder = 5, IsPublished = true,
+                DisplayOrder = 6, IsPublished = true,
                 Slug = "employee-onboarding-system", Title = "Employee Onboarding System", Category = "HR & Document Automation",
                 Summary = "Secure onboarding APIs for collecting user input, processing documents and capturing signatures.",
                 Technologies = ["ASP.NET Core", "C#", "RESTful APIs", "JWT", "Repository Pattern"],
@@ -249,7 +272,7 @@ public static class DbSeeder
             },
             new Project
             {
-                DisplayOrder = 6, IsPublished = true,
+                DisplayOrder = 7, IsPublished = true,
                 Slug = "imedicine-doctor", Title = "I Medicine Doctor — Doctor Admin Panel", Category = "Healthcare",
                 Summary = "Responsive admin panel for doctors to manage profiles, chambers, appointments, patient records and online prescriptions.",
                 Technologies = ["Angular", "Bootstrap"],
@@ -264,7 +287,7 @@ public static class DbSeeder
             },
             new Project
             {
-                DisplayOrder = 7, IsPublished = true,
+                DisplayOrder = 8, IsPublished = true,
                 Slug = "document-management-system", Title = "Document Management System (DMS)", Category = "Desktop Application",
                 Summary = "Windows Forms application that watches folders, captures incoming files in real time and syncs them to a central server.",
                 Technologies = ["C#", "WinForms", "SQLite"],
@@ -278,7 +301,7 @@ public static class DbSeeder
             },
             new Project
             {
-                DisplayOrder = 8, IsPublished = true,
+                DisplayOrder = 9, IsPublished = true,
                 Slug = "portfolio-cms", Title = "Personal Portfolio & Admin CMS", Category = "Web Application",
                 Summary = "This website: a portfolio with a secure admin dashboard for managing every section, documents and contact messages.",
                 Description = "An ASP.NET Core application that serves the public site and an admin CMS from one deployment. Content lives in SQLite and is continuously backed up to S3-compatible object storage, so it survives restarts on an ephemeral free-tier host.",

@@ -206,7 +206,7 @@ public class ProfileInput
     [MaxLength(120)] public string? AvailabilityStatus { get; set; }
     public bool ShowAvailability { get; set; } = true;
     [MaxLength(70)] public string? SeoTitle { get; set; }
-    [MaxLength(170)] public string? SeoDescription { get; set; }
+    [MaxLength(1000)] public string? SeoDescription { get; set; }
     [HttpUrl] public string? SiteUrl { get; set; }
 
     public void ApplyTo(Profile p)
